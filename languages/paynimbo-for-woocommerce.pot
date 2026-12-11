@@ -1,0 +1,254 @@
+# Copyright (C) 2026 Inovstudios / Rodrigo
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-04T23:35:38+00:00\n"
+"Project-Id-Version: PayNimbo for WooCommerce 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/paynimbo-for-woocommerce\n"
+"X-Domain: paynimbo-for-woocommerce\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: paynimbo-for-woocommerce.php:3
+msgid "PayNimbo for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: paynimbo-for-woocommerce.php:4
+msgid "PayNimbo payment gateway for WooCommerce, with Blocks checkout support, automatic USD conversion for non-USD store currencies, and webhook confirmation."
+msgstr ""
+
+#. Author of the plugin
+#: paynimbo-for-woocommerce.php:6
+msgid "Inovstudios / Rodrigo"
+msgstr ""
+
+#: includes/class-paynimbo-blocks-integration.php:56
+#: includes/class-paynimbo-gateway.php:21
+#: includes/class-paynimbo-gateway.php:48
+#: assets/js/blocks-checkout.js:11
+msgid "Pay with PayNimbo"
+msgstr ""
+
+#: includes/class-paynimbo-blocks-integration.php:57
+#: includes/class-paynimbo-gateway.php:24
+#: includes/class-paynimbo-gateway.php:55
+#: assets/js/blocks-checkout.js:12
+msgid "You will be redirected to PayNimbo to complete the payment with USDC on Base."
+msgstr ""
+
+#. translators: %s is the approximate amount charged in USDC.
+#: includes/class-paynimbo-currency.php:152
+#: includes/class-paynimbo-gateway.php:224
+#: includes/class-paynimbo-gateway.php:232
+#, php-format
+msgid "Amount charged: ≈ %s USDC."
+msgstr ""
+
+#: includes/class-paynimbo-for-woocommerce.php:74
+msgid "Settings"
+msgstr ""
+
+#: includes/class-paynimbo-for-woocommerce.php:79
+msgid "PayNimbo for WooCommerce requires WooCommerce to be active."
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:13
+msgid "PayNimbo"
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:14
+msgid "Accept USDC on Base through PayNimbo."
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:39
+msgid "Enable/Disable"
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:41
+msgid "Enable PayNimbo payments"
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:45
+msgid "Title"
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:47
+msgid "Title shown to customers at checkout."
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:52
+msgid "Description"
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:54
+msgid "Short checkout description for the payment method."
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:59
+msgid "Mode"
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:61
+msgid "Use a test key for sandbox payments or a live key for production."
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:65
+msgid "Test"
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:66
+msgid "Live"
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:70
+msgid "API key"
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:72
+msgid "PayNimbo API key. Test keys start with ipk_test_ and live keys start with ipk_live_."
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:77
+msgid "Webhook secret"
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:79
+msgid "Secret used to verify PayNimbo webhook signatures."
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:84
+msgid "FX margin"
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:86
+msgid "Optional percentage added to the USD conversion rate for non-USD store currencies."
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:118
+msgid "PayNimbo is enabled, but the API key or webhook secret is still missing."
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:320
+msgid "PayNimbo rejected the payment request."
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:338
+msgid "PayNimbo returned an invalid response."
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:347
+msgid "We could not find the order to create the PayNimbo charge."
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:359
+msgid "Configure the PayNimbo API key and webhook secret before taking payments."
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:367
+msgid "The selected mode is Test, but the API key does not start with ipk_test_."
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:375
+msgid "The selected mode is Live, but the API key does not start with ipk_live_."
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:384
+msgid "PayNimbo could not calculate a USD amount for this order right now. Please try again later."
+msgstr ""
+
+#. translators: %s: WooCommerce order number.
+#: includes/class-paynimbo-gateway.php:394
+#, php-format
+msgid "WooCommerce order #%s"
+msgstr ""
+
+#. translators: %s: store name.
+#: includes/class-paynimbo-gateway.php:396
+#, php-format
+msgid "Payment for %s"
+msgstr ""
+
+#. translators: %s is the gateway error message.
+#: includes/class-paynimbo-gateway.php:422
+#, php-format
+msgid "PayNimbo could not create the payment: %s"
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:433
+msgid "PayNimbo returned an unexpected charge payload."
+msgstr ""
+
+#. translators: 1: original total, 2: original currency, 3: USD total, 4: base FX rate, 5: margin.
+#: includes/class-paynimbo-gateway.php:456
+#, php-format
+msgid "PayNimbo converted %1$s %2$s to %3$s USD using a base rate of %4$s and a %5$s%% margin. Amount charged: ≈ %3$s USDC."
+msgstr ""
+
+#: includes/class-paynimbo-gateway.php:467
+msgid "Awaiting PayNimbo payment confirmation."
+msgstr ""
+
+#: includes/class-paynimbo-webhook.php:29
+msgid "Webhook secret is not configured."
+msgstr ""
+
+#: includes/class-paynimbo-webhook.php:38
+msgid "Invalid webhook signature."
+msgstr ""
+
+#: includes/class-paynimbo-webhook.php:43
+msgid "Webhook payload must be valid JSON."
+msgstr ""
+
+#: includes/class-paynimbo-webhook.php:59
+msgid "WooCommerce order not found for this PayNimbo webhook."
+msgstr ""
+
+#: includes/class-paynimbo-webhook.php:373
+msgid "The webhook did not include the charge amount and currency."
+msgstr ""
+
+#. translators: 1: charge amount, 2: charge currency, 3: expected amount, 4: expected currency.
+#: includes/class-paynimbo-webhook.php:385
+#, php-format
+msgid "Charge %1$s %2$s does not match the expected order amount %3$s %4$s."
+msgstr ""
+
+#. translators: %s is the reason the payment was not accepted.
+#: includes/class-paynimbo-webhook.php:399
+#, php-format
+msgid "PayNimbo reported a payment, but it was NOT accepted: %s Check the payment in the PayNimbo dashboard before shipping."
+msgstr ""
+
+#: includes/class-paynimbo-webhook.php:435
+msgid "the charge id does not match the one saved on this order."
+msgstr ""
+
+#: includes/class-paynimbo-webhook.php:448
+msgid "payment received is lower than the amount due."
+msgstr ""
+
+#. translators: 1: amount paid, 2: expected amount currency, 3: expected amount, 4: expected currency.
+#. translators: 1: amount paid, 2: payment currency, 3: expected amount, 4: expected currency.
+#: includes/class-paynimbo-webhook.php:458
+#: includes/class-paynimbo-webhook.php:472
+#, php-format
+msgid "the amount paid (%1$s %2$s) is lower than the amount due (%3$s %4$s)."
+msgstr ""
+
+#. translators: %s is the transaction hash or webhook id.
+#: includes/class-paynimbo-webhook.php:492
+#, php-format
+msgid "PayNimbo confirmed the payment. Transaction: %s"
+msgstr ""
+
+#: includes/class-paynimbo-webhook.php:503
+msgid "PayNimbo reported the payment as failed or expired."
+msgstr ""
